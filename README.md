@@ -39,7 +39,7 @@ The node is a **wildcard passthrough**: its input/output socket accepts any type
 
 ```bash
 cd ComfyUI/custom_nodes/
-git clone https://github.com/VRAM-Hoarder/free-model-and-node-cache.git
+git clone https://github.com/VRAM-Hoarder/ComfyUI-Free_model_and_node_cache.git
 ```
 
 No external requirements. Just restart ComfyUI. The node appears under **`utils/system`** as **"Free Model & Node Cache"**.
