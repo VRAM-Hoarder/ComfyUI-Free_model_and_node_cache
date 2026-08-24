@@ -42,7 +42,7 @@ cd ComfyUI/custom_nodes/
 git clone https://github.com/VRAM-Hoarder/free-model-and-node-cache.git
 ```
 
-Restart ComfyUI. The node appears under **`utils/system`** as **"Free Model & Node Cache"**.
+No external requirements. Just restart ComfyUI. The node appears under **`utils/system`** as **"Free Model & Node Cache"**.
 
 ## Usage
 
@@ -51,6 +51,7 @@ Place the node between your final generation step and your save node, e.g.:
 ```
 VAE Decode → Free Model & Node Cache → Save Image
 ```
+<img width="1655" height="516" alt="grafik" src="https://github.com/user-attachments/assets/fcb4a9f9-b0c6-433d-9cf3-2a7ac40fae31" />
 
 Each time the workflow runs, it will unload the model and free memory right after decoding — before the next run starts. This trades a small model-reload time on the next generation (negligible on fast NVMe storage) for eliminating VRAM buildup and crashes across long generation sessions.
 
