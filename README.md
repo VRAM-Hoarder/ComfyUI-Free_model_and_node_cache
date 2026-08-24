@@ -4,7 +4,7 @@ A ComfyUI custom node that replicates the function of the "Free model and node c
 
 ## The Problem
 
-ComfyUI's UI has a "Free model and node cache" button (top toolbar) that unloads all models from VRAM and system RAM. I found no equivalent node for this you can drop into a workflow graph and really cleasr everythind, as if the UI button would be pressed (which I often forgot).
+ComfyUI's UI has a "Free model and node cache" button (top toolbar) that unloads all models from VRAM and system RAM. I found no equivalent node for this function, that you can drop into a workflow graph and that really clears everything, as if the UI button would be pressed (which I often forgot).
 
 Existing cache-clearing nodes (e.g. "Clean VRAM used" / "Clear cache all" from [ComfyUI-Easy-Use](https://github.com/yolain/ComfyUI-Easy-Use)) operate through ComfyUI's Python-level model management objects from inside the graph. In practice, this is noticeably weaker than the toolbar button: with demanding checkpoints (e.g. large bf16 models), VRAM usage creeps up across consecutive generations even with those nodes in place, eventually hanging the whole ComfyUI process and requiring a hard restart.
 
