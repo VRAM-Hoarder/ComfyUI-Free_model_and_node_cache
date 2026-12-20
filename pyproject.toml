@@ -1,0 +1,22 @@
+[project]
+name = "prompt_edit_en"
+description = "ComfyUI custom node that replicates the function of the -Free model and node cache- toolbar button, usable INLINE in a workflow, so you can force a VRAM/RAM cleanup automatically after every generation instead of clicking a button manually."
+version = "1.0.1"
+license = {file = "LICENSE"}
+dependencies = []
+
+classifiers = [
+# For OS-independent nodes (works on all operating systems)
+"Operating System :: OS Independent",
+]
+
+[project.urls]
+Repository = "https://github.com/VRAM-Hoarder/ComfyUI-Free_model_and_node_cache"
+"Bug Tracker" = "https://github.com/VRAM-Hoarder/ComfyUI-Free_model_and_node_cache/issues"
+#  Used by Comfy Registry https://registry.comfy.org
+
+[tool.comfy]
+PublisherId = "vram-hoarder"
+DisplayName = "Comfyui_Prompt_Edit_EN"
+Icon = ""
+includes = []
